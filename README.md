@@ -31,6 +31,7 @@ defaults to it. The chart never defaults to `latest`.
 
 | Chart | Whatomate | Checked |
 | --- | --- | --- |
+| 0.2.0 | 0.1.1-beta-0.18 | Not yet verified |
 | 0.1.0 | 0.1.1-beta-0.17 | On kind with PostgreSQL 17 and Redis 7: install, migrations and `/health` on every CI run; uninstall keeping the volume and reinstall by hand |
 
 Whatomate is pre-1.0 and every release so far is marked pre-release. It has renamed settings between

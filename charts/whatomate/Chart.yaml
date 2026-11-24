@@ -2,8 +2,8 @@ apiVersion: v2
 name: whatomate
 description: Community Helm chart for Whatomate, a self-hosted WhatsApp Business platform
 type: application
-version: 0.1.0
-appVersion: "0.1.1-beta-0.17"
+version: 0.2.0
+appVersion: "0.1.1-beta-0.18"
 home: https://github.com/ankit373/whatomate-helm
 sources:
   - https://github.com/ankit373/whatomate-helm
